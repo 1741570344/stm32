@@ -1,0 +1,12 @@
+project\gizwits_protocol.o: Gizwits\gizwits_protocol.c
+project\gizwits_protocol.o: .\Utils\ringBuffer.h
+project\gizwits_protocol.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+project\gizwits_protocol.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+project\gizwits_protocol.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+project\gizwits_protocol.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+project\gizwits_protocol.o: Gizwits\gizwits_product.h
+project\gizwits_protocol.o: Gizwits\gizwits_protocol.h
+project\gizwits_protocol.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+project\gizwits_protocol.o: .\Utils\common.h
+project\gizwits_protocol.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\ctype.h
+project\gizwits_protocol.o: .\Utils\dataPointTools.h

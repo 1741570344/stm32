@@ -1,0 +1,9 @@
+project\ringbuffer.o: Utils\ringbuffer.c
+project\ringbuffer.o: Utils\ringBuffer.h
+project\ringbuffer.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+project\ringbuffer.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+project\ringbuffer.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+project\ringbuffer.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+project\ringbuffer.o: Utils\common.h
+project\ringbuffer.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+project\ringbuffer.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\ctype.h

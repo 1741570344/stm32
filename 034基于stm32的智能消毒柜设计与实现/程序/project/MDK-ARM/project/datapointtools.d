@@ -1,0 +1,9 @@
+project\datapointtools.o: Utils\dataPointTools.c
+project\datapointtools.o: Utils\dataPointTools.h
+project\datapointtools.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+project\datapointtools.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+project\datapointtools.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+project\datapointtools.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+project\datapointtools.o: Utils\common.h
+project\datapointtools.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+project\datapointtools.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\ctype.h
